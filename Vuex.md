@@ -81,7 +81,7 @@ Vuex is used to help the project to have a centralized _data store_ for all the 
     }
   }
 ```
-**actions:**
+## **actions:**
 * retrieveToken: it receives two parameters, the context and the credentials written in the login box. This method makes a request to start a session, if credentials are valid it returns an Auth Token, otherwise it returns an exception.
 * destroyToken: it receives the context as parameter. It deletes the token from the local storage of the browser.
 * changeLoadingState: it receives the contextas parameter. It calls the method that changes the loading state.
