@@ -9,6 +9,6 @@ The project uses the following _Vue.js_ tools or extensions (click on the extens
 
 ## Basic views
 You can check the composition of each view by clicking on it.
-- Home
+- [Home](https://github.com/Marcelo2m97/TinMarin_AdminPanel/wiki/Home-view-component)
 - Login
 - Logout
